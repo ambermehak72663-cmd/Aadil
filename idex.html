@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadil | Creative Designer</title>
+
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #9b59b6;
+            --secondary: #ff9ac7;
+            --background: #ffe6f2;
+            --text: #3b084b;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: var(--background);
+            color: var(--text);
+        }
+
+        a { text-decoration: none; }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 120px 20px;
+            background: linear-gradient(180deg, var(--primary), #5e1f77);
+            color: #fff;
+        }
+        header h1 span { color: var(--secondary); }
+
+        .hero-btn {
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: var(--secondary);
+            color: var(--text);
+            font-weight: bold;
+            border-radius: 6px;
+            transition: .3s;
+        }
+        .hero-btn:hover {
+            background: var(--primary);
+            color: #fff;
+            transform: scale(1.08);
+        }
+
+        /* SECTIONS */
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 8px;
+        }
+
+        .card {
+            background: #fff0f8;
+            border-left: 4px solid var(--primary);
+            padding: 20px;
+            margin: 12px 0;
+            border-radius: 8px;
+            transition: .3s;
+        }
+        .card:hover {
+            background: #ffd9eb;
+            transform: translateX(6px);
+        }
+
+        li i {
+            color: var(--primary);
+            margin-right: 8px;
+        }
+
+        /* CONTACT */
+        .contact a {
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 18px;
+            background: var(--primary);
+            color: #fff;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <header>
+        <h1>Hi, I’m <span>Aadil</span></h1>
+        <p>Creative Designer | UI Enthusiast | Digital Artist</p>
+        <a href="#contact" class="hero-btn"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2><i class="fa-solid fa-user"></i> About Me</h2>
+        <p>
+            I’m Aadil — A passionate Creative Designer who loves turning ideas into visual experiences.
+            Skilled in modern, clean and eye-catching design work for web & digital platforms.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2><i class="fa-solid fa-wand-magic-sparkles"></i> Skills</h2>
+
+        <div class="card">
+            <strong>Design Tools</strong>
+            <ul>
+                <li><i class="fa-solid fa-pen-nib"></i> Photoshop</li>
+                <li><i class="fa-solid fa-image"></i> Canva</li>
+                <li><i class="fa-solid fa-vector-square"></i> Figma (Basics)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <strong>Creative Ability</strong>
+            <ul>
+                <li><i class="fa-solid fa-palette"></i> Branding & Logo Design</li>
+                <li><i class="fa-solid fa-icons"></i> Social Media Post Design</li>
+                <li><i class="fa-solid fa-rectangle-ad"></i> Poster/Banner Design</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2><i class="fa-solid fa-diagram-project"></i> Projects</h2>
+        <ul>
+            <li class="card"><strong>Brand Identity Kit</strong> – A consistent brand visual set</li>
+            <li class="card"><strong>Event Poster Series</strong> – Attractive event promotions</li>
+        </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2><i class="fa-solid fa-envelope"></i> Contact</h2>
+        <p>Email: <a href="mailto:example@gmail.com">example@gmail.com</a></p>
+        <p>Location: Pakistan</p>
+    </section>
+
+    <footer>© 2025 Aadil | All Rights Reserved</footer>
+</body>
+</html>
